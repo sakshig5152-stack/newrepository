@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Student Learning Hub</title>
+</head>
+<body>
+      <h1>Welcome to student Learning Hub</h1>
+      <p>Explore our courses and registers for your learning journey.</p>
+      <h2>Our courses</h2>
+      <ol>
+          <li><b>Popular courses</b>
+              <ul>
+                 <li>Web development</li>
+                 <li>Artifical Intelligence</li>
+                 <li>C Programming </li>
+                 <li>Data science</li>
+              </ul>
+          </li>
+          <li><b>Registration Process</b>
+              <ul type="square">
+                 <li>Choose your course</li>
+                  <li>fill in your details</li>
+                   <li>Submit the form</li>
+                    <li>start learning</li>
+
+               </ul>
+          </li>
+          <li><b> Web technologies</b>
+             <ul type="circle">
+              <li><b>HTML</b> hyper text markup language</li>
+                <li><b>CSS</b> cascading style sheets</li>
+                <li><b>JavaScript</b> programming language for the web</li>
+
+             </ul>
+         </li>
+      
+      </ol>
+      <h2>Learning Resources</h2>
+      <p>Listen to our introduction</p> 
+      <audio src="C:\Users\Sakshi\Downloads\sample-3s.mp3" controls></audio>
+      <br>
+      <p>Watch our introduction video</p>
+      <video src="C:\Users\Sakshi\Downloads\sample-5s.mp4" poster="C:\Users\Sakshi\OneDrive\Pictures\image 2.jpg" controls height="200" width="200"></video>
+      <h2>Student Registration</h2>
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required/>
+        <br>
+        <br>
+        <label for="email">Email</label>
+        <input type="email" id="email" required/>
+        <br>
+        <br>
+        <label for="password">Password</label>
+         <input type="text" id="password" minlength="8" maxlength="8" required/>
+         <br>
+         <br>
+         <label>Gender:</label><br>
+         <input type="radio" id="male" name="gender" value="male" />
+         <label for="male">Male</label>
+         <input type="radio" id="female" name="gender" value="female" />
+         <label for="female"> Female</label>
+         <br>
+         <br>
+         <label>Select Your course:</label><br>
+         <select>
+             <option>cse with ai and ml</option>
+             <option>BBA</option>
+             <option>BSC</option>
+         </select>
+        <br>
+         <br>
+        <label >Select Your Skills:</label><br>
+        <input type="radio" name="skills" value="c programming"/>
+        <label >C progrmming</label>
+        <input type="radio" name="skills" value="HTML"/>
+        <label >HTML</label>
+        <input type="radio" name="skills" value="css"/>
+        <label>CSS</label>
+        <input type="radio" name="skills" value="python"/>
+         <label>Python</label>
+         <br>
+         <br>
+        <label>Date of birth:</label>
+        <input type="date" name="date" required/>
+        <br>
+        <br>
+        <label >Address</label><br>
+        <textarea row="5" column="10"></textarea><br>
+        <br>
+        <br>
+        <label for="photo">Upload Student Photo:</label><br>
+         <input type="file" id="photo" name="photo" required/>
+         <br>
+         <br>
+        <button type="submit">submit</button><button type="reset">reset</button>
+
+      </form>
+</body>
+</html>
